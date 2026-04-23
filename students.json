@@ -1,0 +1,94 @@
+{
+    "students": [
+        {
+            "id": 1,
+            "name": "Aarav",
+            "class": "10",
+            "subject": "Math",
+            "marks": 81,
+            "grade": "B",
+            "status": "Pass"
+        },
+        {
+            "id": 2,
+            "name": "Diya",
+            "class": "10",
+            "subject": "Science",
+            "marks": 100,
+            "grade": "A",
+            "status": "Pass"
+        },
+        {
+            "id": 3,
+            "name": "Rohan",
+            "class": "9",
+            "subject": "English",
+            "marks": 74,
+            "grade": "C",
+            "status": "Pass"
+        },
+        {
+            "id": 4,
+            "name": "Ananya",
+            "class": "8",
+            "subject": "Math",
+            "marks": 58,
+            "grade": "F",
+            "status": "Fail"
+        },
+        {
+            "id": 5,
+            "name": "Kiran",
+            "class": "10",
+            "subject": "Physics",
+            "marks": 67,
+            "grade": "C",
+            "status": "Pass"
+        },
+        {
+            "id": 6,
+            "name": "Meera",
+            "class": "9",
+            "subject": "Chemistry",
+            "marks": 88,
+            "grade": "B",
+            "status": "Pass"
+        },
+        {
+            "id": 7,
+            "name": "Arjun",
+            "class": "8",
+            "subject": "Biology",
+            "marks": 45,
+            "grade": "F",
+            "status": "Fail"
+        },
+        {
+            "id": 8,
+            "name": "Sneha",
+            "class": "10",
+            "subject": "English",
+            "marks": 79,
+            "grade": "B",
+            "status": "Pass"
+        },
+        {
+            "id": 9,
+            "name": "Rahul",
+            "class": "9",
+            "subject": "Math",
+            "marks": 90,
+            "grade": "A",
+            "status": "Pass"
+        },
+        {
+            "id": 10,
+            "name": "Pooja",
+            "class": "8",
+            "subject": "Science",
+            "marks": 62,
+            "grade": "C",
+            "status": "Pass"
+        }
+    ]
+}

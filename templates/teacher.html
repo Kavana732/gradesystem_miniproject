@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Teacher</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+<div class="container">
+<h2>Teacher Dashboard</h2>
+
+<form method="POST">
+<input type="number" name="id" placeholder="Student ID" required>
+<input type="number" name="marks" placeholder="Marks" required>
+<button type="submit">Update</button>
+</form>
+
+<table>
+<tr>
+<th>ID</th><th>Name</th><th>Marks</th><th>Grade</th><th>Status</th>
+</tr>
+
+{% for s in students %}
+<tr>
+<td>{{ s.id }}</td>
+<td>{{ s.name }}</td>
+<td>{{ s.marks }}</td>
+<td>{{ s.grade }}</td>
+<td class="{{ 'pass' if s.status == 'Pass' else 'fail' }}">
+{{ s.status }}
+</td>
+</tr>
+{% endfor %}
+
+</table>
+
+<a href="/logout"><button>Logout</button></a>
+
+</div>
+</body>
+</html>

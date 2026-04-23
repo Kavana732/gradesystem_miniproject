@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+<div class="container">
+<h2>Student Dashboard</h2>
+
+<table>
+<tr>
+<th>Name</th><th>Subject</th><th>Marks</th><th>Grade</th><th>Status</th>
+</tr>
+
+{% for s in students %}
+<tr>
+<td>{{ s.name }}</td>
+<td>{{ s.subject }}</td>
+<td>{{ s.marks }}</td>
+<td>{{ s.grade }}</td>
+<td class="{{ 'pass' if s.status == 'Pass' else 'fail' }}">
+{{ s.status }}
+</td>
+</tr>
+{% endfor %}
+
+</table>
+
+<a href="/logout"><button>Logout</button></a>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,125 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    min-height: 100vh;
+    color: #333;
+}
+
+/* CONTAINER */
+.container {
+    width: 85%;
+    margin: 40px auto;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* HEADER */
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #2a5298;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th {
+    background: #2a5298;
+    color: white;
+    padding: 12px;
+    text-transform: uppercase;
+}
+
+td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+/* ROW HOVER */
+tr:hover {
+    background: #f5f7ff;
+}
+
+/* STATUS COLORS */
+.pass {
+    color: green;
+    font-weight: bold;
+}
+
+.fail {
+    color: red;
+    font-weight: bold;
+}
+
+/* FORM */
+form {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+input {
+    padding: 10px;
+    margin: 5px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    width: 180px;
+}
+
+/* BUTTON */
+button {
+    padding: 10px 18px;
+    background: #2a5298;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #1e3c72;
+    transform: scale(1.05);
+}
+
+/* LOGIN BOX CENTER */
+.container form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* LOGOUT BUTTON */
+a button {
+    margin-top: 15px;
+}
+body {
+    font-family: 'Poppins', sans-serif;
+}
+button {
+    background: linear-gradient(to right, #36d1dc, #5b86e5);
+}
+table {
+    border-radius: 10px;
+    overflow: hidden;
+}
+.card {
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    margin: 10px 0;
+}
